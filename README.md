@@ -36,13 +36,26 @@ in enterprise networking, infrastructure and automation.
 - Python Network Automation
 - Network Security Fundamentals
 
-## 🛠️ Tools & Technologies
+## 🔧 Hands-On Technical Experience
 
-- Cisco Packet Tracer
-- macOS
-- Low Voltage Cabling
-- Access Control Systems
-- Git & GitHub
+### Low Voltage & Access Control Technician
+**ECCS Florida | November 2026 – Present**
+
+- Installation of low-voltage cabling and physical infrastructure.
+- Installation and troubleshooting of electronic access control systems.
+- Hardware installation and connectivity troubleshooting.
+- Troubleshooting card readers and access control devices.
+- Identifying physical connectivity and wiring issues.
+
+### Senior Mobile Expert
+**T-Mobile | October 2018 – October 2026**
+
+- Diagnosed Wi-Fi, cellular and mobile connectivity issues.
+- Configured and supported iOS and Android devices.
+- Troubleshot hardware, software and application-related issues.
+- Assisted customers with email configuration, data transfers and device security settings.
+- Documented technical issues and escalated unresolved problems.
+- Communicated technical solutions to non-technical customers.
 
 ## 🎯 2027 Goals
 
