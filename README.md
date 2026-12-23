@@ -5,6 +5,15 @@
 
 📍 Miami, Florida, United States
 
+### 💻 Technologies I'm Learning & Using
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-006B9E?logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-222B38?logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-306998?logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-BE3C22?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?logo=github&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-48566A?logo=apple&logoColor=white)
+
 ## 👨‍💻 About Me
 
 I'm a Low Voltage & Access Control Technician transitioning into
